@@ -1,0 +1,26 @@
+{
+    "name": "neetigya/rest-api-toolkit",
+    "version": "1.0.0",
+    "description": "PHP utilities for REST APIs: response builder, status constants, field normalizer, optional AES encryption",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Neetigya",
+            "email": "portfolio@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "NexusCommerce\\Api\\": "src/"
+        }
+    },
+    "suggest": {
+        "illuminate/support": "For Laravel integration"
+    }
+}
